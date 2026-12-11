@@ -1,0 +1,4 @@
+--Basics of HTML,CSS,JS
+--API'S
+--Angular
+--Component Driven Architecture
