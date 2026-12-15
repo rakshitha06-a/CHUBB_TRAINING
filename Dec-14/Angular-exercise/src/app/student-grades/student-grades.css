@@ -1,0 +1,22 @@
+
+h2 {
+  text-align: center;
+  color: #244c80;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 12px;
+  text-align: center;
+}
+
+th {
+  background: #315caa;
+  color: white;
+}
