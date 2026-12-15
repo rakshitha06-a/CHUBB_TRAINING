@@ -1,0 +1,9 @@
+<!-- <h2>Employees page</h2>
+<p>View and manage employees information.</p>-->
+
+<h2>Employees List</h2>
+@for(emp of employees; track emp.id){
+    <p>{{ emp.id }} - {{ emp.name }}
+        <a [routerLink]="['/employees', emp.id]">View Details</a>
+    </p>
+}
