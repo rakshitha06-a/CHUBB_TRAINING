@@ -1,0 +1,66 @@
+
+.container {
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 15px;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 12px;
+}
+
+h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.parent {
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.parent h3 {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #eeeeee;
+    margin: 20px 0;
+}
+
+.details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px 0;
+    font-size: 15px;
+}
+
+.details span:last-child {
+    font-weight: 600;
+}
+
+.pass {
+    color: #16834b;
+}
+
+.fail {
+    color: red;
+}
+
+.communication {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    margin: 20px 0;
+    color: #555555;
+}
+
+.child {
+    border: 1px solid #eeeeee;
+    border-radius: 10px;
+    padding: 12px;
+}
