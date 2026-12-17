@@ -1,0 +1,44 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background-color: #123456;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+nav {
+  margin-top: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 20px;
+  font-size: 18px;
+}
+
+nav a:hover {
+  color: yellow;
+}
+
+main {
+  padding: 30px;
+  min-height: 70vh;
+}
+
+h2 {
+  color: #123456;
+}
+
+a {
+  cursor: pointer;
+}
