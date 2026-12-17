@@ -1,0 +1,101 @@
+<h1>Lifecycle Hooks Demonstration</h1>
+
+<button (click)="showComponent()">
+    Create Component
+</button>
+
+<button (click)="increaseSalary()">
+    Increase Salary
+</button>
+
+<button (click)="hideComponent()">
+    Destroy Component
+</button>
+
+<hr>
+
+@if (showEmployee()) {
+
+    <app-employee [salary]="salary()">
+    </app-employee>
+
+  }
+
+
+
+<!--<h1>Custom Directive Demonstration</h1>
+
+<p appHighlight>
+    Highlight this paragraph
+</p>
+
+<p appHighlight="lightgreen">
+    Employee Details
+</p>
+
+<h2 appHighlight="lightblue">
+    Employee Management System
+</h2>
+
+<button appHighlight="orange">
+    Submit
+</button>
+
+<p>
+    Normal paragraph without directive
+</p>
+-->
+
+
+<!--<h1>Custom Font Hover Directive</h1>
+
+<p appFontHover>
+  Hover over this text
+</p>
+
+<p appFontHover="30px">
+  Employee Details
+</p>
+
+<h2 appFontHover="36px">
+  Employee Management System
+</h2>
+
+<button appFontHover="28px">
+  Submit
+</button>
+
+<p>
+  Normal text without directive
+</p>-->
+
+
+<!--
+<h2>Angular Pipes Demonstration</h2>
+
+<p>Original Name: {{ name }}</p>
+
+<p>Uppercase: {{ name | uppercase }}</p>
+
+<p>Lowercase: {{ name | lowercase }}</p>
+
+<p>Titlecase: {{ name | titlecase }}</p>
+
+<p>Salary: {{ salary | currency:'INR' }}</p>
+
+<p>Joining Date: {{ joiningDate | date:'dd-MMM-yyyy' }}</p>
+
+<p>Performance: {{ performance | percent }}</p>
+
+<p>Rating: {{ rating | number:'1.2-2' }}</p>
+
+<p>Short Name: {{ name | slice:0:5 }}</p>
+
+<pre>{{ employee | json }}</pre>-->
+
+<!--
+<h2>Customer Information</h2>
+<p>Policy number:{{policyNumber | mask}}</p>
+<p>Account number:{{accountNumber | mask:4}}</p>
+<p>Mobile number:{{mobileNumber | mask:3}}</p>
+-->
