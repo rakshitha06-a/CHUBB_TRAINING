@@ -1,0 +1,49 @@
+
+import { Component, inject, signal } from '@angular/core';
+import { HttpClient } from '@angular/common/http';
+
+interface User {
+  id: number;
+  username: string;
+  email: string;
+  firstName: string;
+  lastName: string;
+  gender: string;
+  image: string;
+}
+
+@Component({
+  selector: 'app-payroll',
+  imports: [],
+  styleUrl: './payroll.css',
+  templateUrl: './payroll.html',
+})
+export class Payroll {
+
+  http = inject(HttpClient);
+
+  user = signal<User | null>(null);
+
+  errorMessage = signal('');
+
+  getProfile() {
+
+    this.http.get<User>(
+      'https://dummyjson.com/auth/me'
+    ).subscribe({
+
+      next: response => {
+        this.user.set(response);
+        this.errorMessage.set('');
+      },
+
+      error: err => {
+        this.user.set(null);
+        this.errorMessage.set('Unable to retrieve profile');
+      }
+
+    });
+
+  }
+
+}
