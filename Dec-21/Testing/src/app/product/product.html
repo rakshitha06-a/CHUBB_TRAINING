@@ -1,0 +1,16 @@
+
+<div class="container">
+
+  <h1>Discount Calculator</h1>
+
+  <h2>Product Price: ₹{{ productPrice }}</h2>
+
+  <h2 id="finalPrice">
+    Final Price: ₹{{ finalPrice() }}
+  </h2>
+
+  <button id="calculate" (click)="calculateFinalPrice()">
+    Calculate Discount
+  </button>
+
+</div>
