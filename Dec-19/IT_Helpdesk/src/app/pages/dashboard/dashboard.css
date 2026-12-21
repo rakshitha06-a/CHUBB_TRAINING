@@ -1,0 +1,22 @@
+
+.dashboard h1 {
+  color: #173b65;
+}
+
+.dashboard-links {
+  display: flex;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.dashboard-links a {
+  padding: 12px 22px;
+  background: #1769aa;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.dashboard-links a:hover {
+  background: #104d80;
+}

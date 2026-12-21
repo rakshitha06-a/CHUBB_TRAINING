@@ -1,0 +1,27 @@
+
+.denied-card {
+  text-align: center;
+  background: white;
+  padding: 60px 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.denied-card h1 {
+  color: #dc2626;
+  font-size: 35px;
+}
+
+.denied-card h2 {
+  color: #64748b;
+}
+
+.denied-card a {
+  display: inline-block;
+  background: #1769aa;
+  color: white;
+  text-decoration: none;
+  padding: 12px 20px;
+  border-radius: 5px;
+  margin-top: 20px;
+}

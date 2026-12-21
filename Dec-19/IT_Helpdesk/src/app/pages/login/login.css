@@ -1,0 +1,48 @@
+
+.login-card {
+  max-width: 450px;
+  margin: 35px auto;
+  padding: 35px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.login-card h1 {
+  text-align: center;
+  color: #173b65;
+}
+
+.login-card label {
+  display: block;
+  margin-top: 18px;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.login-card input {
+  width: 100%;
+}
+
+.login-btn {
+  width: 100%;
+  margin-top: 25px;
+  padding: 12px;
+  background: #1769aa;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.demo-btn {
+  margin: 5px;
+  padding: 10px;
+  background: #e5edf7;
+  border: 1px solid #b8c8dc;
+  border-radius: 5px;
+}
+
+.error {
+  color: red;
+  text-align: center;
+}

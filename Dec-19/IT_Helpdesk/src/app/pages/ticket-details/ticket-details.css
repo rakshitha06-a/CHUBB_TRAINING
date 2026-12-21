@@ -1,0 +1,14 @@
+
+.card h2 {
+  color: #173b65;
+}
+
+.card p {
+  padding: 8px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.card a {
+  color: #1769aa;
+  text-decoration: none;
+}

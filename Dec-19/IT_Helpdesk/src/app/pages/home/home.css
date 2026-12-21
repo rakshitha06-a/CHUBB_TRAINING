@@ -1,0 +1,30 @@
+
+.home-card {
+  text-align: center;
+  background: white;
+  padding: 80px 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  margin-top: 50px;
+}
+
+.home-card h1 {
+  color: #173b65;
+  font-size: 36px;
+}
+
+.home-card p {
+  color: #64748b;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.start-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 13px 28px;
+  background: #1769aa;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
