@@ -1,69 +1,73 @@
-﻿
-using System;
+﻿/*using System;
 using System.Collections.Generic;
+using System.Linq;
 
 class Program
 {
     public static void Main(string[] args)
     {
-        // Create HashSet
-        HashSet<int> numbers = new HashSet<int>()
+        List<int> numbers = new List<int>()
         {
-            10, 20, 30, 40, 50
+            40, 10, 30, 20, 50, 20, 60
         };
 
-        // 1. Add elements
-        numbers.Add(60);
+        // 1. Where - Filter elements
+        var filtered = numbers.Where(n => n > 30);
+        Console.WriteLine("Filtered: " + string.Join(", ", filtered));
 
-        // 2. Add duplicate - returns false
-        Console.WriteLine(numbers.Add(20));
+        // 2. Select - Transform elements
+        var squares = numbers.Select(n => n * n);
+        Console.WriteLine("Squares: " + string.Join(", ", squares));
 
-        // 3. Remove
-        numbers.Remove(30);
+        // 3. OrderBy - Ascending order
+        var ascending = numbers.OrderBy(n => n);
+        Console.WriteLine("Ascending: " + string.Join(", ", ascending));
 
-        // 4. Search
-        Console.WriteLine(numbers.Contains(40));
+        // 4. OrderByDescending - Descending order
+        var descending = numbers.OrderByDescending(n => n);
+        Console.WriteLine("Descending: " + string.Join(", ", descending));
 
-        // 5. Count
-        Console.WriteLine(numbers.Count);
+        // 5. Distinct - Remove duplicates
+        var unique = numbers.Distinct();
+        Console.WriteLine("Unique: " + string.Join(", ", unique));
 
-        // 6. Display all elements
-        foreach (int n in numbers)
-        {
-            Console.WriteLine(n);
-        }
+        // 7. First matching element
+        Console.WriteLine("First match: " + numbers.First(n => n > 25));
 
-        // 7. Union
-        HashSet<int> other = new HashSet<int>()
-        {
-            40, 50, 60, 70
-        };
+        // 8. Last element
+        Console.WriteLine("Last: " + numbers.Last());
 
-        numbers.UnionWith(other);
+        // 9. Any - Check if at least one element matches
+        Console.WriteLine("Any above 50: " + numbers.Any(n => n > 50));
 
-        Console.WriteLine("Union: " + string.Join(", ", numbers));
+        // 10. All - Check if every element matches
+        Console.WriteLine("All above 0: " + numbers.All(n => n > 0));
 
-        // 8. Intersection
-        HashSet<int> intersection = new HashSet<int>(numbers);
-        intersection.IntersectWith(other);
+        // 11. Take - Retrieve first 3 elements
+        var firstThree = numbers.Take(3);
+        Console.WriteLine("Take: " + string.Join(", ", firstThree));
 
-        Console.WriteLine("Intersection: " + string.Join(", ", intersection));
+        // 12. Skip - Skip first 3 elements
+        var remaining = numbers.Skip(3);
+        Console.WriteLine("Skip: " + string.Join(", ", remaining));
 
-        // 9. Difference
-        HashSet<int> difference = new HashSet<int>(numbers);
-        difference.ExceptWith(other);
+        // 13. Combine multiple operations
+        var result = numbers
+            .Where(n => n > 20)
+            .OrderByDescending(n => n)
+            .Take(3);
 
-        Console.WriteLine("Difference: " + string.Join(", ", difference));
-
-        // 10. Check subset
-        Console.WriteLine(numbers.IsSubsetOf(other));
-
-        // 11. Check superset
-        Console.WriteLine(numbers.IsSupersetOf(other));
-
-        // 12. Clear
-        numbers.Clear();
-
-        Console.WriteLine("Count after Clear: " + numbers.Count);
+        Console.WriteLine("Combined: " + string.Join(", ", result));
+    }
+}
+*/
+using ConsoleApp6;
+class Program
+{
+    public static void Main(string[] args)
+    {
+        string message = "Welcome to C sharp programming";
+        Console.WriteLine(message.ToUpper());
+        Console.WriteLine(message.WordCount());
     }
 }
